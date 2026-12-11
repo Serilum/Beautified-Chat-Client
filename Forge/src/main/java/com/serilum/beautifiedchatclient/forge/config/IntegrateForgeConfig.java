@@ -1,7 +1,7 @@
 package com.serilum.beautifiedchatclient.forge.config;
 
 import com.serilum.beautifiedchatclient.util.Reference;
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import net.minecraftforge.client.ConfigScreenHandler;
 import net.minecraftforge.fml.ModLoadingContext;
 

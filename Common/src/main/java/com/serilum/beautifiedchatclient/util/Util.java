@@ -1,7 +1,7 @@
 package com.serilum.beautifiedchatclient.util;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.ColourFunctions;
+import com.serilum.collective.functions.ColourFunctions;
 import com.serilum.beautifiedchatclient.config.ConfigHandler;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
@@ -58,7 +58,7 @@ public class Util {
 
 	public static List<Pair<Style, String>> getStyledParts(Component message) {
 		List<Pair<Style, String>> styledParts = new ArrayList<>();
-		message.visit((style, text) -> {
+		message.visitUnbounded((style, text) -> {
 			styledParts.add(Pair.of(style, text));
 			return Optional.empty();
 		}, Style.EMPTY);

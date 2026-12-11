@@ -1,10 +1,10 @@
 package com.serilum.beautifiedchatclient;
 
 import com.serilum.beautifiedchatclient.events.BeautifulChatEvent;
-import com.natamus.collective.fabric.callbacks.CollectiveChatEvents;
+import com.serilum.collective.fabric.callbacks.CollectiveChatEvents;
 import net.fabricmc.api.ClientModInitializer;
 import com.serilum.beautifiedchatclient.util.Reference;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents;
 import net.minecraft.network.chat.ChatType;
 import net.minecraft.network.chat.Component;
