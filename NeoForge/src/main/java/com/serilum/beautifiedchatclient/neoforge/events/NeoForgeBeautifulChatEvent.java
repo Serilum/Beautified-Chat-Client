@@ -11,6 +11,10 @@ public class NeoForgeBeautifulChatEvent {
 	@OnlyIn(Dist.CLIENT)
 	@SubscribeEvent
 	public static void onClientChat(ClientChatReceivedEvent e) {
+		if (e instanceof ClientChatReceivedEvent.System systemEvent && systemEvent.isOverlay()) {
+			return;
+		}
+
 		Component originalMessage = e.getMessage();
 		Component newMessage = BeautifulChatEvent.onClientChat(null, e.getMessage(), e.getSender());
 		
